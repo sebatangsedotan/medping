@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_border">#E5E7EB</color>
+    <color name="dot_tetes">#3B82F6</color>
+    <color name="dot_salep">#22C55E</color>
+    <color name="dot_empty">#D1D5DB</color>
+    <color name="dot_missed_border">#EF4444</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="section_header">#9CA3AF</color>
+    <color name="current_hour_bg">#DBEAFE</color>
+    <color name="nav_selected">#3B82F6</color>
+    <color name="button_text">#FFFFFF</color>
+</resources>

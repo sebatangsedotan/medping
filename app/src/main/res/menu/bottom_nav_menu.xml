@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_jadwal"
+        android:title="@string/tab_jadwal"
+        android:icon="@drawable/ic_jadwal" />
+    <item
+        android:id="@+id/nav_obat"
+        android:title="@string/tab_obat"
+        android:icon="@drawable/ic_obat" />
+    <item
+        android:id="@+id/nav_riwayat"
+        android:title="@string/tab_riwayat"
+        android:icon="@drawable/ic_riwayat" />
+    <item
+        android:id="@+id/nav_pengaturan"
+        android:title="@string/tab_pengaturan"
+        android:icon="@drawable/ic_pengaturan" />
+</menu>
